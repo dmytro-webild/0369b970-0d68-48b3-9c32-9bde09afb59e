@@ -140,7 +140,7 @@ const HeroBillboard = ({
         />
         <div className="flex flex-col gap-6" >
           <div ref={mediaContainerRef} className={cls("w-full overflow-hidden rounded-theme-capped card p-4 [perspective:1000px]", mediaWrapperClassName)}>
-            <div className="w-full h-full transition-transform duration-500 [transform-style:preserve-3d] hover:[transform:rotateY(180deg)]">
+            <div className="w-full h-full transition-transform duration-500 [transform-style:preserve-3d] hover:[transform:rotateX(180deg)]">
               <MediaContent
                 imageSrc={imageSrc}
                 videoSrc={videoSrc}
