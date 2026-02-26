@@ -61,7 +61,7 @@ interface HeroBillboardProps {
   buttonTextClassName?: string;
   mediaWrapperClassName?: string;
   imageClassName?: string;
-  marqueeClassName?: string;
+   marqueeClassName?: string;
   marqueeItemClassName?: string;
   marqueeCardClassName?: string;
   marqueeImageClassName?: string;
